@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Events</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/htmx.min.js"></script>
+</head>
+<body>
+<div class="layout">
+{{template "sidebar" "events"}}
+<main class="content">
+<div class="page-header">
+    <h1>Events</h1>
+    <input type="text" name="q" placeholder="Search events..." value="{{.Query}}"
+           hx-get="/events/table" hx-trigger="keyup changed delay:300ms" hx-target="#events" hx-swap="outerHTML">
+</div>
+{{template "events-table" .}}
+</main>
+</div>
+</body>
+</html>

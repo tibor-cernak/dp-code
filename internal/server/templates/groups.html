@@ -1,0 +1,36 @@
+{{define "groups-table"}}
+<table id="groups" class="groups">
+    <tr>
+        <th>Name</th>
+        <th>Category</th>
+        <th>Risk coefficient</th>
+        <th></th>
+    </tr>
+    {{range .}}
+    <tr>
+        <td><span style="background-color:{{.Color}}; padding:4px 8px; border-radius:4px; color:white">{{.Name}}</span></td>
+        <td>{{.Category}}</td>
+        <td>{{.RiskDisplay}}</td>
+        <td class="group-actions">
+            <button type="button" onclick="document.getElementById('edit-group-{{.ID}}').showModal()">Edit</button>
+            <button class="delete" hx-post="/groups/{{.ID}}/delete" hx-target="#groups" hx-swap="outerHTML">Delete</button>
+            <dialog id="edit-group-{{.ID}}">
+                <form hx-post="/groups/{{.ID}}" hx-target="#groups" hx-swap="outerHTML"
+                      hx-on::after-request="if(event.detail.successful){this.closest('dialog').close()}">
+                    <h2>Edit group</h2>
+                    <input type="text" name="name" value="{{.Name}}" required>
+                    <input type="number" name="risk_coefficient" placeholder="Risk coefficient (optional)" value="{{.RiskValue}}">
+                    <input type="color" name="color" value="{{.Color}}">
+                    <div class="dialog-actions">
+                        <button type="button" onclick="this.closest('dialog').close()">Cancel</button>
+                        <button type="submit">Save</button>
+                    </div>
+                </form>
+            </dialog>
+        </td>
+    </tr>
+    {{else}}
+    <tr><td colspan="4">No groups yet</td></tr>
+    {{end}}
+</table>
+{{end}}

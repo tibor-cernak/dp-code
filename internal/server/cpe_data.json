@@ -1,0 +1,797 @@
+[
+  {
+    "pattern": "^microsoft visual studio 2010 tools for office runtime",
+    "vendor": "microsoft",
+    "product": "visual_studio_2010_tools_for_office_runtime"
+  },
+  {
+    "pattern": "^microsoft visual studio tools for applications 2019",
+    "vendor": "microsoft",
+    "product": "visual_studio_tools_for_applications_2019"
+  },
+  {
+    "pattern": "^microsoft visual studio tools for applications 2022",
+    "vendor": "microsoft",
+    "product": "visual_studio_tools_for_applications_2022"
+  },
+  {
+    "pattern": "^intel\u00ae hardware accelerated execution manager",
+    "vendor": "intel",
+    "product": "hardware_accelerated_execution_manager"
+  },
+  {
+    "pattern": "^microsoft visual studio 2010 ultimate",
+    "vendor": "microsoft",
+    "product": "visual_studio"
+  },
+  {
+    "pattern": "^microsoft skype for business entry",
+    "vendor": "microsoft",
+    "product": "skype_for_business"
+  },
+  {
+    "pattern": "^adobe acrobat reader dc \\- deutsch",
+    "vendor": "adobe",
+    "product": "acrobat_reader_dc"
+  },
+  {
+    "pattern": "^mcafee data exchange layer for ma",
+    "vendor": "mcafee",
+    "product": "data_exchange_layer"
+  },
+  {
+    "pattern": "^citrix virtual apps and desktops",
+    "vendor": "citrix",
+    "product": "virtual_apps_and_desktops"
+  },
+  {
+    "pattern": "^hpe system management homepage",
+    "vendor": "hp",
+    "product": "system_management_homepage"
+  },
+  {
+    "pattern": "^jetbrains teamcity build agent",
+    "vendor": "jetbrains",
+    "product": "teamcity"
+  },
+  {
+    "pattern": "^java\\(tm\\) se development kit",
+    "vendor": "oracle",
+    "product": "jdk"
+  },
+  {
+    "pattern": "^technitium dns server version",
+    "vendor": "technitium",
+    "product": "dnsserver"
+  },
+  {
+    "pattern": "^microsoft visual studio code",
+    "vendor": "microsoft",
+    "product": "visual_studio_code"
+  },
+  {
+    "pattern": "^veeam backup \\& replication",
+    "vendor": "veeam",
+    "product": "veeam_backup_\\&_replication"
+  },
+  {
+    "pattern": "^php hypertext preprocessor",
+    "vendor": "php",
+    "product": "php"
+  },
+  {
+    "pattern": "^universal management suite",
+    "vendor": "igel",
+    "product": "universal_management_suite"
+  },
+  {
+    "pattern": "^mcafee security scan plus",
+    "vendor": "mcafee",
+    "product": "security_scan_plus"
+  },
+  {
+    "pattern": "^microsoft sql server 2017",
+    "vendor": "microsoft",
+    "product": "sql_server_2017"
+  },
+  {
+    "pattern": "^microsoft sql server 2022",
+    "vendor": "microsoft",
+    "product": "sql_server_2022"
+  },
+  {
+    "pattern": "^microsoft sql server 2019",
+    "vendor": "microsoft",
+    "product": "sql_server_2019"
+  },
+  {
+    "pattern": "^microsoft sql server 2016",
+    "vendor": "microsoft",
+    "product": "sql_server_2016"
+  },
+  {
+    "pattern": "^zabbix agent \\(64\\-bit\\)",
+    "vendor": "zabbix",
+    "product": "zabbix-agent"
+  },
+  {
+    "pattern": "^skype for business basic",
+    "vendor": "microsoft",
+    "product": "skype_for_business"
+  },
+  {
+    "pattern": "^microsoft asp\\.net core",
+    "vendor": "microsoft",
+    "product": "asp.net_core"
+  },
+  {
+    "pattern": "^java se development kit",
+    "vendor": "oracle",
+    "product": "jdk"
+  },
+  {
+    "pattern": "^forcepoint one endpoint",
+    "vendor": "forcepoint",
+    "product": "one_endpoint"
+  },
+  {
+    "pattern": "^netwrix password secure",
+    "vendor": "netwrix",
+    "product": "password_secure"
+  },
+  {
+    "pattern": "^mozilla thunderbird esr",
+    "vendor": "mozilla",
+    "product": "thunderbird_esr"
+  },
+  {
+    "pattern": "^adobe shockwave player",
+    "vendor": "adobe",
+    "product": "shockwave_player"
+  },
+  {
+    "pattern": "^solarwinds tftp server",
+    "vendor": "solarwinds",
+    "product": "tftp_server"
+  },
+  {
+    "pattern": "^remote desktop manager",
+    "vendor": "devolutions",
+    "product": "remote_desktop_manager"
+  },
+  {
+    "pattern": "^microsoft edge webview",
+    "vendor": "microsoft",
+    "product": "edge_chromium"
+  },
+  {
+    "pattern": "^avast premium security",
+    "vendor": "avast",
+    "product": "premium_security"
+  },
+  {
+    "pattern": "^microsoft silverlight",
+    "vendor": "microsoft",
+    "product": "silverlight"
+  },
+  {
+    "pattern": "^apple software update",
+    "vendor": "apple",
+    "product": "software_update"
+  },
+  {
+    "pattern": "^sonicwall netextender",
+    "vendor": "sonicwall",
+    "product": "netextender"
+  },
+  {
+    "pattern": "^vmware remote console",
+    "vendor": "vmware",
+    "product": "remote_console"
+  },
+  {
+    "pattern": "^oracle vm virtualbox",
+    "vendor": "oracle",
+    "product": "vm_virtualbox"
+  },
+  {
+    "pattern": "^remote mouse version",
+    "vendor": "remotemouse",
+    "product": "emote_interactive_studio"
+  },
+  {
+    "pattern": "^prtg network monitor",
+    "vendor": "paessler",
+    "product": "prtg_network_monitor"
+  },
+  {
+    "pattern": "^lenovo system update",
+    "vendor": "lenovo",
+    "product": "system_update"
+  },
+  {
+    "pattern": "^webadvisor by mcafee",
+    "vendor": "mcafee",
+    "product": "webadvisor"
+  },
+  {
+    "pattern": "^mozilla thunderbird",
+    "vendor": "mozilla",
+    "product": "thunderbird"
+  },
+  {
+    "pattern": "^7\\-zip",
+    "vendor": "7-zip",
+    "product": "7-zip"
+  },
+  {
+    "pattern": "^zoom outlook plugin",
+    "vendor": "zoom",
+    "product": "zoom_plugin_for_microsoft_outlook"
+  },
+  {
+    "pattern": "^pdf\\-xchange editor",
+    "vendor": "pdf-xchange",
+    "product": "pdf-xchange_editor"
+  },
+  {
+    "pattern": "^mcafee safe connect",
+    "vendor": "mcafee",
+    "product": "safe_connect"
+  },
+  {
+    "pattern": "^advanced ip scanner",
+    "vendor": "radmin",
+    "product": "advanced_ip_scanner"
+  },
+  {
+    "pattern": "^adobe flash player",
+    "vendor": "adobe",
+    "product": "flash_player"
+  },
+  {
+    "pattern": "^synology assistant",
+    "vendor": "synology",
+    "product": "assistant"
+  },
+  {
+    "pattern": "^grafanaenterprise",
+    "vendor": "grafana",
+    "product": "grafana-enterprise"
+  },
+  {
+    "pattern": "^azure data studio",
+    "vendor": "microsoft",
+    "product": "azure_data_studio"
+  },
+  {
+    "pattern": "^agente quest kace",
+    "vendor": "quest",
+    "product": "kace_systems_management_appliance"
+  },
+  {
+    "pattern": "^vlc media player",
+    "vendor": "videolan",
+    "product": "vlc_media_player"
+  },
+  {
+    "pattern": "^foxit pdf reader",
+    "vendor": "foxit",
+    "product": "pdf_reader"
+  },
+  {
+    "pattern": "^adobe acrobat dc",
+    "vendor": "adobe",
+    "product": "acrobat_dc"
+  },
+  {
+    "pattern": "^foxit phantompdf",
+    "vendor": "foxitsoftware",
+    "product": "phantompdf"
+  },
+  {
+    "pattern": "^foxit pdf editor",
+    "vendor": "foxitsoftware",
+    "product": "pdf_editor"
+  },
+  {
+    "pattern": "^zoom \\(64\\-bit\\)",
+    "vendor": "zoom",
+    "product": "zoom"
+  },
+  {
+    "pattern": "^citrix workspace",
+    "vendor": "citrix",
+    "product": "workspace"
+  },
+  {
+    "pattern": "^filezilla client",
+    "vendor": "filezilla-project",
+    "product": "filezilla_client"
+  },
+  {
+    "pattern": "^veeam one client",
+    "vendor": "veeam",
+    "product": "one"
+  },
+  {
+    "pattern": "^suricata ids/ips",
+    "vendor": "oisf",
+    "product": "suricata"
+  },
+  {
+    "pattern": "^qnap qfinder pro",
+    "vendor": "qnap",
+    "product": "qfinder_pro"
+  },
+  {
+    "pattern": "^ibm websphere mq",
+    "vendor": "ibm",
+    "product": "websphere_mq"
+  },
+  {
+    "pattern": "^mozilla firefox",
+    "vendor": "mozilla",
+    "product": "firefox"
+  },
+  {
+    "pattern": "^mozilla firefox",
+    "vendor": "mozilla",
+    "product": "firefox_esr"
+  },
+  {
+    "pattern": "^cylance protect",
+    "vendor": "cylance",
+    "product": "cylanceprotect"
+  },
+  {
+    "pattern": "^forticlient vpn",
+    "vendor": "fortinet",
+    "product": "forticlient"
+  },
+  {
+    "pattern": "^gpl ghostscript",
+    "vendor": "artifex",
+    "product": "ghostscript"
+  },
+  {
+    "pattern": "^mysql workbench",
+    "vendor": "oracle",
+    "product": "mysql_workbench"
+  },
+  {
+    "pattern": "^total commander",
+    "vendor": "ghisler",
+    "product": "total_commander"
+  },
+  {
+    "pattern": "^fluig smartsync",
+    "vendor": "totvs",
+    "product": "fluig"
+  },
+  {
+    "pattern": "^microsoft teams",
+    "vendor": "microsoft",
+    "product": "teams"
+  },
+  {
+    "pattern": "^openvpn connect",
+    "vendor": "openvpn",
+    "product": "connect"
+  },
+  {
+    "pattern": "^mongodb compass",
+    "vendor": "mongodb",
+    "product": "compass"
+  },
+  {
+    "pattern": "^microsoft edge",
+    "vendor": "microsoft",
+    "product": "edge_chromium"
+  },
+  {
+    "pattern": "^google updater",
+    "vendor": "google",
+    "product": "update_helper"
+  },
+  {
+    "pattern": "^zabbix agent 2",
+    "vendor": "zabbix",
+    "product": "zabbix-agent2"
+  },
+  {
+    "pattern": "^docker desktop",
+    "vendor": "docker",
+    "product": "desktop"
+  },
+  {
+    "pattern": "^zoom workplace",
+    "vendor": "zoom",
+    "product": "workplace_desktop"
+  },
+  {
+    "pattern": "^sophos connect",
+    "vendor": "sophos",
+    "product": "connect"
+  },
+  {
+    "pattern": "^skype version",
+    "vendor": "microsoft",
+    "product": "skype"
+  },
+  {
+    "pattern": "^vmware player",
+    "vendor": "vmware",
+    "product": "workstation"
+  },
+  {
+    "pattern": "^apache tomcat",
+    "vendor": "apache",
+    "product": "tomcat"
+  },
+  {
+    "pattern": "^java 8 update",
+    "vendor": "oracle",
+    "product": "jre"
+  },
+  {
+    "pattern": "^google chrome",
+    "vendor": "google",
+    "product": "chrome"
+  },
+  {
+    "pattern": "^adobe acrobat",
+    "vendor": "adobe",
+    "product": "acrobat_reader"
+  },
+  {
+    "pattern": "^putty release",
+    "vendor": "putty",
+    "product": "putty"
+  },
+  {
+    "pattern": "^putty version",
+    "vendor": "putty",
+    "product": "putty"
+  },
+  {
+    "pattern": "^globalprotect",
+    "vendor": "paloaltonetworks",
+    "product": "globalprotect"
+  },
+  {
+    "pattern": "^pdf24 creator",
+    "vendor": "pdf24",
+    "product": "pdf24_creator"
+  },
+  {
+    "pattern": "^mongodb shell",
+    "vendor": "mongodb",
+    "product": "mongosh"
+  },
+  {
+    "pattern": "^opera stable",
+    "vendor": "opera",
+    "product": "opera_browser"
+  },
+  {
+    "pattern": "^mysql server",
+    "vendor": "oracle",
+    "product": "mysql"
+  },
+  {
+    "pattern": "^foxit reader",
+    "vendor": "foxit",
+    "product": "pdf_reader"
+  },
+  {
+    "pattern": "^vmware tools",
+    "vendor": "vmware",
+    "product": "tools"
+  },
+  {
+    "pattern": "^mcafee agent",
+    "vendor": "mcafee",
+    "product": "mcafee_agent"
+  },
+  {
+    "pattern": "^imagemagick",
+    "vendor": "imagemagick",
+    "product": "imagemagick"
+  },
+  {
+    "pattern": "^libreoffice",
+    "vendor": "libreoffice",
+    "product": "libreoffice"
+  },
+  {
+    "pattern": "^notepad\\+\\+",
+    "vendor": "don_ho",
+    "product": "notepad\\+\\+"
+  },
+  {
+    "pattern": "^tortoisesvn",
+    "vendor": "tigris",
+    "product": "tortoisesvn"
+  },
+  {
+    "pattern": "^realplayer",
+    "vendor": "realnetworks",
+    "product": "realplayer"
+  },
+  {
+    "pattern": "^postgresql",
+    "vendor": "postgresql",
+    "product": "postgresql"
+  },
+  {
+    "pattern": "^grafanaoss",
+    "vendor": "grafana",
+    "product": "grafana"
+  },
+  {
+    "pattern": "^teamviewer",
+    "vendor": "teamviewer",
+    "product": "teamviewer"
+  },
+  {
+    "pattern": "^cortex xdr",
+    "vendor": "paloaltonetworks",
+    "product": "cortex_xdr_agent"
+  },
+  {
+    "pattern": "^powershell",
+    "vendor": "microsoft",
+    "product": "powershell"
+  },
+  {
+    "pattern": "^proton vpn",
+    "vendor": "proton",
+    "product": "protonvpn"
+  },
+  {
+    "pattern": "^wireshark",
+    "vendor": "wireshark",
+    "product": "wireshark"
+  },
+  {
+    "pattern": "^seamonkey",
+    "vendor": "mozilla",
+    "product": "seamonkey"
+  },
+  {
+    "pattern": "^quicktime",
+    "vendor": "apple",
+    "product": "quicktime"
+  },
+  {
+    "pattern": "^adobe air",
+    "vendor": "adobe",
+    "product": "adobe_air_sdk"
+  },
+  {
+    "pattern": "^mremoteng",
+    "vendor": "mremoteng",
+    "product": "mremoteng"
+  },
+  {
+    "pattern": "^postman x",
+    "vendor": "postman",
+    "product": "postman"
+  },
+  {
+    "pattern": "^tera term",
+    "vendor": "tera_term_project",
+    "product": "tera_term"
+  },
+  {
+    "pattern": "^wireguard",
+    "vendor": "wireguard",
+    "product": "wireguard"
+  },
+  {
+    "pattern": "^tailscale",
+    "vendor": "tailscale",
+    "product": "tailscale"
+  },
+  {
+    "pattern": "^magicinfo",
+    "vendor": "samsung",
+    "product": "magicinfo_9_server"
+  },
+  {
+    "pattern": "^irfanview",
+    "vendor": "irfanview",
+    "product": "irfanview"
+  },
+  {
+    "pattern": "^greenshot",
+    "vendor": "getgreenshot",
+    "product": "greenshot"
+  },
+  {
+    "pattern": "^keepassxc",
+    "vendor": "keepassxc",
+    "product": "keepassxc"
+  },
+  {
+    "pattern": "^nextcloud",
+    "vendor": "nextcloud",
+    "product": "desktop"
+  },
+  {
+    "pattern": "^pidgin",
+    "vendor": "pidgin",
+    "product": "pidgin"
+  },
+  {
+    "pattern": "^node\\.js",
+    "vendor": "nodejs",
+    "product": "nodejs"
+  },
+  {
+    "pattern": "^tightvnc",
+    "vendor": "tightvnc",
+    "product": "tightvnc"
+  },
+  {
+    "pattern": "^ultravnc",
+    "vendor": "uvnc",
+    "product": "ultravnc"
+  },
+  {
+    "pattern": "^firebird",
+    "vendor": "firebirdsql",
+    "product": "firebird"
+  },
+  {
+    "pattern": "^marktext",
+    "vendor": "marktext",
+    "product": "marktext"
+  },
+  {
+    "pattern": "^draw\\.io",
+    "vendor": "diagrams",
+    "product": "drawio"
+  },
+  {
+    "pattern": "^whatsapp",
+    "vendor": "whatsapp",
+    "product": "whatsapp"
+  },
+  {
+    "pattern": "^freesshd",
+    "vendor": "freesshd",
+    "product": "freesshd"
+  },
+  {
+    "pattern": "^jenkins",
+    "vendor": "jenkins",
+    "product": "jenkins"
+  },
+  {
+    "pattern": "^usbpcap",
+    "vendor": "usbpcap_project",
+    "product": "usbpcap"
+  },
+  {
+    "pattern": "^spotify",
+    "vendor": "spotify",
+    "product": "spotify"
+  },
+  {
+    "pattern": "^mongodb",
+    "vendor": "mongodb",
+    "product": "mongodb"
+  },
+  {
+    "pattern": "^openssl",
+    "vendor": "openssl",
+    "product": "openssl"
+  },
+  {
+    "pattern": "^openvpn",
+    "vendor": "openvpn",
+    "product": "openvpn"
+  },
+  {
+    "pattern": "^safari",
+    "vendor": "apple",
+    "product": "safari"
+  },
+  {
+    "pattern": "^clamav",
+    "vendor": "clamav",
+    "product": "clamav"
+  },
+  {
+    "pattern": "^python",
+    "vendor": "python",
+    "product": "python"
+  },
+  {
+    "pattern": "^photos",
+    "vendor": "microsoft",
+    "product": "photos"
+  },
+  {
+    "pattern": "^itunes",
+    "vendor": "apple",
+    "product": "itunes"
+  },
+  {
+    "pattern": "^7\\-zip",
+    "vendor": "7-zip",
+    "product": "7-zip"
+  },
+  {
+    "pattern": "^winscp",
+    "vendor": "winscp",
+    "product": "winscp"
+  },
+  {
+    "pattern": "^bitrix",
+    "vendor": "bitrix24",
+    "product": "bitrix24"
+  },
+  {
+    "pattern": "^winrar",
+    "vendor": "rarlab",
+    "product": "winrar"
+  },
+  {
+    "pattern": "^skype",
+    "vendor": "microsoft",
+    "product": "skype"
+  },
+  {
+    "pattern": "^npcap",
+    "vendor": "nmap",
+    "product": "npcap"
+  },
+  {
+    "pattern": "^steam",
+    "vendor": "valvesoftware",
+    "product": "steam_client"
+  },
+  {
+    "pattern": "^brave",
+    "vendor": "brave",
+    "product": "browser"
+  },
+  {
+    "pattern": "^webex",
+    "vendor": "cisco",
+    "product": "webex_meetings"
+  },
+  {
+    "pattern": "^cacti",
+    "vendor": "cacti",
+    "product": "cacti"
+  },
+  {
+    "pattern": "^qemu",
+    "vendor": "qemu",
+    "product": "qemu"
+  },
+  {
+    "pattern": "^java",
+    "vendor": "oracle",
+    "product": "jre"
+  },
+  {
+    "pattern": "^gimp",
+    "vendor": "gimp",
+    "product": "gimp"
+  },
+  {
+    "pattern": "^git",
+    "vendor": "git-scm",
+    "product": "git"
+  },
+  {
+    "pattern": "^vim",
+    "vendor": "vim",
+    "product": "vim"
+  }
+]

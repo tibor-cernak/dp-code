@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Device detail: {{.Device.Address}}</title>
+        <link rel="stylesheet" href="/static/style.css">
+        <script src="/static/htmx.min.js"></script>
+    </head>
+    <body>
+        <div class="layout">
+            {{template "sidebar" "devices"}}
+            <main class="content">
+            <p class="back-link">
+                <a href="/">&#8592; Devices</a>
+            </p>
+            <h1>{{if .Device.Name}}{{.Device.Name}}{{else}}{{.Device.Address}}{{end}}</h1>
+            {{if .Device.DeletedAt}}<p><strong>Deleted</strong> at {{.Device.DeletedAt.Format "15:04:05 02.01.2006"}}</p>{{end}}
+
+            <div class="detail-columns">
+                <div class="detail-column">
+                    <div class="detail-grid">
+                        <div class="detail-row"><label>Address</label><div class="value">{{.Device.Address}}</div></div>
+                        <div class="detail-row"><label>OS</label><div class="value">{{.Device.OS}}</div></div>
+                        <div class="detail-row"><label>MAC</label><div class="value">{{.Device.MAC}}</div></div>
+                        <div class="detail-row"><label>First seen</label><div class="value">{{.Device.FirstSeen.Format "15:04:05 02.01.2006"}}</div></div>
+                        <div class="detail-row"><label>Last seen</label><div class="value">{{.Device.LastSeen.Format "15:04:05 02.01.2006"}}</div></div>
+                        <div class="detail-row"><label>Apps</label><div class="value">{{len .Device.Apps}}</div></div>
+                    </div>
+
+                    <h2>Rename</h2>
+                    <form hx-post="/devices/{{.Device.Address}}" hx-target="body">
+                        <input type="text" name="name" value="{{.Device.Name}}" placeholder="Device name">
+                        <button type="submit">Save</button>
+                    </form>
+                    
+                    <form hx-post="/devices/{{.Device.Address}}/delete" hx-target="body" hx-confirm="Delete this device? This cannot be undone.">
+                        <button type="submit" class="delete">Delete device</button>
+                    </form>
+                </div>
+
+                <div class="detail-column">
+                    <h2>Groups</h2>
+                    <table id="device-groups">
+                        <tr><th>Name</th><th>Category</th><th></th></tr>
+                        {{range .Groups}}
+                        <tr>
+                            <td><span style="background-color:{{.Color}}; padding:2px 8px; border-radius:4px;">{{.Name}}</span></td>
+                            <td>{{.Category}}</td>
+                            <td>
+                                <button hx-post="/devices/{{$.Device.Address}}/groups/{{.ID}}/delete" hx-target="body">Remove</button>
+                            </td>
+                        </tr>
+                        {{else}}
+                        <tr><td colspan="3">Not in any group</td></tr>
+                        {{end}}
+                    </table>
+
+                    <form hx-post="/devices/{{.Device.Address}}/groups" hx-target="body">
+                        <select name="group_id">
+                            {{range .AllGroups}}
+                            <option value="{{.ID}}">{{.Name}} ({{.Category}})</option>
+                            {{end}}
+                        </select>
+                        <button type="submit">Add to group</button>
+                    </form>
+                </div>
+            </div>
+
+            <details>
+                <summary>Installed apps ({{len .Device.Apps}})</summary>
+                <input type="text" id="apps-filter" placeholder="Filter by name...">
+                <table id="installed-apps">
+                    <thead>
+                        <tr><th>App</th><th>Version</th></tr>
+                    </thead>
+                    <tbody>
+                        {{range .Device.Apps}}
+                        <tr><td>{{.Name}}</td><td>{{.Version}}</td></tr>
+                        {{else}}
+                        <tr><td colspan="2">No apps reported</td></tr>
+                        {{end}}
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">
+                                <button type="button" id="apps-prev">Prev</button>
+                                <span id="apps-page-info"></span>
+                                <button type="button" id="apps-next">Next</button>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </details>
+            <script type="module" src="/static/filterable-table.js"></script>
+
+            <details>
+                <summary>Vulnerabilities ({{len .Vulnerabilities}})</summary>
+                <input type="text" id="vulns-filter" placeholder="Filter by app name...">
+                <table id="vulnerabilities-table">
+                    <thead>
+                        <tr><th>App</th><th>Version</th><th>CVE</th><th>CVSS</th><th>EPSS</th><th>KEV</th><th>Fix</th></tr>
+                    </thead>
+                    <tbody>
+                        {{range .Vulnerabilities}}
+                        <tr>
+                            <td>{{.AppName}}</td>
+                            <td>{{.AppVersion}}</td>
+                            <td><a href="https://nvd.nist.gov/vuln/detail/{{.CVEID}}" target="_blank">{{.CVEID}}</a></td>
+                            <td>{{.CVSSScore}}</td>
+                            <td>{{.EPSSPercent}}</td>
+                            <td>{{if .KEV}}yes{{else}}-{{end}}</td>
+                            <td>
+                                {{if .FixLabel}}
+                                    {{if .FixURL}}<a href="{{.FixURL}}" target="_blank">{{.FixLabel}}</a>{{else}}{{.FixLabel}}{{end}}
+                                {{else}}-{{end}}
+                            </td>
+                        </tr>
+                        {{else}}
+                        <tr><td colspan="7">No known vulnerabilities</td></tr>
+                        {{end}}
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="7">
+                                <button type="button" id="vulns-prev">Prev</button>
+                                <span id="vulns-page-info"></span>
+                                <button type="button" id="vulns-next">Next</button>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </details>
+
+            {{if .UnmatchedApps}}
+            <h2>Not checked for vulnerabilities ({{len .UnmatchedApps}})</h2>
+            <p>These apps have no entry in the curated CPE table, so no CVE lookup was attempted for them.</p>
+            <table>
+                <tr><th>App</th></tr>
+                {{range .UnmatchedApps}}
+                <tr><td>{{.}}</td></tr>
+                {{end}}
+            </table>
+            {{end}}
+
+            <details>
+                <summary>App history ({{len .AppDiffs}})</summary>
+                {{range .AppDiffs}}
+                <details class="diff-entry">
+                    <summary>{{.OccurredAt.Format "15:04:05 02.01.2006"}} &mdash; {{len .Changed}} changed, {{len .Added}} added, {{len .Removed}} removed</summary>
+                    <table>
+                        <thead>
+                            <tr><th>App</th><th>Change</th></tr>
+                        </thead>
+                        <tbody>
+                            {{range .Changed}}
+                            <tr class="diff-changed"><td>{{.Name}}</td><td>{{.OldVersion}} &rarr; {{.NewVersion}}</td></tr>
+                            {{end}}
+                            {{range .Added}}
+                            <tr class="diff-added"><td>{{.Name}}</td><td>+ {{.Version}}</td></tr>
+                            {{end}}
+                            {{range .Removed}}
+                            <tr class="diff-removed"><td>{{.Name}}</td><td>&minus; {{.Version}}</td></tr>
+                            {{end}}
+                        </tbody>
+                    </table>
+                </details>
+                {{else}}
+                <p>No app changes recorded</p>
+                {{end}}
+            </details>
+            </main>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,12 @@
+/dp.db
+/dp.db-wal
+/dp.db-shm
+*.log
+/server
+/probe
+/probe-arm64
+/probe-windows.exe
+.idea/
+.claude/
+docs/
+test/vms/ssh/

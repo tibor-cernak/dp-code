@@ -1,0 +1,305 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #ffffff;
+    color: #121111;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 220px;
+    background: #f3f4f6;
+    padding: 24px 0;
+    border-right: 1px solid #d3d8dd;
+}
+
+.sidebar a {
+    color: #121111;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 24px;
+    font-size: 16px;
+    line-height: 20px;
+    text-decoration: none;
+    margin-right: 0;
+    border-top: 1px solid transparent;
+    border-bottom: 1px solid transparent;
+    border-right: 1px solid transparent;
+}
+
+.sidebar-icon {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.sidebar a:hover {
+    background: #ffffff;
+    margin-right: -1px;
+    border-top-color: #d3d8dd;
+    border-bottom-color: #d3d8dd;
+    border-right-color: #ffffff;
+}
+
+.sidebar a.active {
+    background: #ffffff;
+    font-weight: 700;
+    margin-right: -1px;
+    border-top-color: #d3d8dd;
+    border-bottom-color: #d3d8dd;
+    border-right-color: #ffffff;
+}
+
+.content {
+    flex: 1;
+    padding: 32px 40px;
+    position: relative;
+}
+
+.back-link {
+    position: absolute;
+    top: 0;
+    left: 40px;
+    font-size: 14px;
+}
+
+.content h1 {
+    margin-top: 0;
+    font-size: 22px;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.page-header h1 {
+    margin-bottom: 0;
+}
+
+.page-header button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.detail-columns {
+    display: flex;
+    gap: 16px;
+}
+
+.detail-column {
+    flex: 1;
+    min-width: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff;
+    border: 1px solid #d3d8dd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    text-align: left;
+    padding: 10px 16px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+}
+
+th {
+    background: #f3f4f6;
+}
+
+.detail-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 480px;
+}
+
+.detail-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.detail-row label {
+    width: 100px;
+    flex-shrink: 0;
+    font-size: 14px;
+}
+
+.detail-row .value {
+    font-size: 14px;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover td {
+    background: #f9fafb;
+}
+
+form {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+input, select, button {
+    font-size: 14px;
+    padding: 8px 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+
+button {
+    background: #f3f4f6;
+    cursor: pointer;
+}
+
+button.delete {
+    background: #dc2626;
+    color: #ffffff;
+    border: none;
+}
+
+dialog {
+    border: none;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    width: 360px;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+dialog form {
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: 0;
+}
+
+dialog h2 {
+    margin-top: 0;
+}
+
+.dialog-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+details {
+    margin-bottom: 20px;
+}
+
+details > summary {
+    cursor: pointer;
+    font-size: 1.5em;
+    font-weight: 700;
+    list-style: none;
+}
+
+details > summary::-webkit-details-marker {
+    display: none;
+}
+
+details > summary::before {
+    content: '\25B8';
+    display: inline-block;
+    width: 1em;
+}
+
+details[open] > summary::before {
+    content: '\25BE';
+}
+
+details > summary ~ * {
+    margin-top: 12px;
+}
+
+#installed-apps {
+    max-width: 50%;
+}
+
+.diff-entry > summary {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.diff-entry {
+    margin-bottom: 8px;
+}
+
+tr.diff-added td {
+    color: #047857;
+}
+
+tr.diff-removed td {
+    color: #b91c1c;
+}
+
+tr.diff-changed td {
+    color: #1d4ed8;
+}
+
+.dialog-actions button[type="button"] {
+    background: #e5e7eb;
+    color: #121111;
+}
+
+button:hover {
+    background: #ffffff;
+}
+
+button.delete:hover {
+    background: #b91c1c;
+}
+
+.groups .group-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.scan-icon {
+    width: 16px;
+    height: 16px;
+}
+
+.scanning-dots::after {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: bottom;
+    width: 0;
+    content: "\2026";
+}
+
+.htmx-request .scanning-dots::after {
+    animation: ellipsis steps(4, end) 900ms infinite;
+}
+
+@keyframes ellipsis {
+    to {
+        width: 1.25em;
+    }
+}

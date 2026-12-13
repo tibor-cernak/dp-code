@@ -1,0 +1,35 @@
+{{define "devices-table"}}
+<table id="devices" class="devices" hx-get="/devices?q={{.Query | urlquery}}&page={{.Page}}" hx-trigger="every 10s" hx-swap="outerHTML">
+    <tr>
+        <th>Address</th>
+        <th>Name</th>
+        <th>OS</th>
+        <th>MAC</th>
+        <th>Last Seen</th>
+        <th>Groups</th>
+    </tr>
+    {{range .Devices}}
+    <tr>
+        <td><a href="/devices/{{.Address}}">{{.Address}}</a></td>
+        <td>{{.Name}}</td>
+        <td>{{.OS}}</td>
+        <td>{{.MAC}}</td>
+        <td>{{.LastSeen.Format "15:04:05 02.01.2006"}}</td>
+        <td>
+            {{range .Groups}}
+            <span style="background-color:{{.Color}}; padding:2px 8px; border-radius:4px; color:white">{{.Name}}</span>
+            {{end}}
+        </td>
+    </tr>
+    {{end}}
+    <tfoot>
+        <tr>
+            <td colspan="6">
+                {{if .HasPrev}}<button hx-get="/devices?q={{.Query | urlquery}}&page={{.PrevPage}}" hx-target="#devices" hx-swap="outerHTML">Prev</button>{{end}}
+                Page {{.Page}} of {{.TotalPages}}
+                {{if .HasNext}}<button hx-get="/devices?q={{.Query | urlquery}}&page={{.NextPage}}" hx-target="#devices" hx-swap="outerHTML">Next</button>{{end}}
+            </td>
+        </tr>
+    </tfoot>
+</table>
+{{end}}

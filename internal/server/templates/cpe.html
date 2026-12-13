@@ -1,0 +1,24 @@
+{{define "cpe-table"}}
+<table id="curated-cpe">
+    <tr>
+        <th>Pattern</th>
+        <th>Vendor</th>
+        <th>Product</th>
+        <th>CPE</th>
+        <th></th>
+    </tr>
+    {{range .}}
+    <tr>
+        <td>{{.Pattern}}</td>
+        <td>{{.Vendor}}</td>
+        <td>{{.Product}}</td>
+        <td>cpe:2.3:a:{{.Vendor}}:{{.Product}}</td>
+        <td>
+            <button class="delete" hx-post="/cpe/{{.ID}}/delete" hx-target="#curated-cpe" hx-swap="outerHTML" hx-confirm="Delete this CPE mapping?">Delete</button>
+        </td>
+    </tr>
+    {{else}}
+    <tr><td colspan="5">No entries yet</td></tr>
+    {{end}}
+</table>
+{{end}}

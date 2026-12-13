@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Groups</title>
+        <link rel="stylesheet" href="/static/style.css">
+        <script src="/static/htmx.min.js"></script>
+    </head>
+    <body>
+        <div class="layout">
+            {{template "sidebar" "groups"}}
+            <main class="content">
+            <div class="page-header">
+                <h1>Groups</h1>
+                <button onclick="document.getElementById('create-group-dialog').showModal()">Create group</button>
+            </div>
+
+            <dialog id="create-group-dialog">
+                <form hx-post="/groups" hx-target="#groups" hx-swap="outerHTML"
+                      hx-on::after-request="if(event.detail.successful){this.reset();this.closest('dialog').close()}">
+                    <h2>Create group</h2>
+                    <input type="text" name="name" placeholder="Name" required>
+                    <select name="category">
+                        <option value="hw_type">HW type</option>
+                        <option value="org_unit">Organizational</option>
+                        <option value="location">Location</option>
+                    </select>
+                    <input type="number" name="risk_coefficient" placeholder="Risk coefficient (optional)">
+                    <input type="color" name="color" value="#6b7280">
+                    <div class="dialog-actions">
+                        <button type="button" onclick="this.closest('dialog').close()">Cancel</button>
+                        <button type="submit">Add group</button>
+                    </div>
+                </form>
+            </dialog>
+
+            {{template "groups-table" .}}
+            </main>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,27 @@
+{{define "events-table"}}
+<table id="events" class="events" hx-get="/events/table?q={{.Query | urlquery}}&page={{.Page}}" hx-trigger="every 10s" hx-swap="outerHTML">
+    <tr>
+        <th>Device</th>
+        <th>Event</th>
+        <th>When</th>
+    </tr>
+    {{range .Events}}
+    <tr>
+        <td><a href="/devices/{{.Address}}">{{if .Name}}{{.Name}}{{else}}{{.Address}}{{end}}</a></td>
+        <td>{{.EventType}}</td>
+        <td>{{.OccurredAt.Format "15:04:05 02.01.2006"}}</td>
+    </tr>
+    {{else}}
+    <tr><td colspan="3">No events</td></tr>
+    {{end}}
+    <tfoot>
+        <tr>
+            <td colspan="3">
+                {{if .HasPrev}}<button hx-get="/events/table?q={{.Query | urlquery}}&page={{.PrevPage}}" hx-target="#events" hx-swap="outerHTML">Prev</button>{{end}}
+                Page {{.Page}} of {{.TotalPages}}
+                {{if .HasNext}}<button hx-get="/events/table?q={{.Query | urlquery}}&page={{.NextPage}}" hx-target="#events" hx-swap="outerHTML">Next</button>{{end}}
+            </td>
+        </tr>
+    </tfoot>
+</table>
+{{end}}

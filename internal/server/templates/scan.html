@@ -1,0 +1,18 @@
+{{define "scan-table"}}
+<table id="scan-results" class="scan-results">
+    <tr>
+        <th>Address</th>
+        <th>Hostname</th>
+        <th>MAC</th>
+    </tr>
+    {{range .}}
+    <tr>
+        <td>{{.Address}}</td>
+        <td>{{.Hostname}}</td>
+        <td>{{.MAC}}</td>
+    </tr>
+    {{else}}
+    <tr><td colspan="3">No unmanaged devices found</td></tr>
+    {{end}}
+</table>
+{{end}}

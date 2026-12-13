@@ -1,0 +1,20 @@
+{{define "alerts-table"}}
+<table id="alerts" class="alerts" hx-get="/alerts/table" hx-trigger="every 10s" hx-swap="outerHTML">
+    <tr>
+        <th>Device</th>
+        <th>Status</th>
+        <th>Triggered at</th>
+        <th>Last seen</th>
+    </tr>
+    {{range .}}
+    <tr>
+        <td>{{if .Name}}{{.Name}}{{else}}{{.Address}}{{end}}</td>
+        <td>{{if eq .AlertType "soft_offline"}}Probe down (host reachable){{else}}Unreachable{{end}}</td>
+        <td>{{.TriggeredAt.Format "15:04:05 02.01.2006"}}</td>
+        <td>{{.LastSeen.Format "15:04:05 02.01.2006"}}</td>
+    </tr>
+    {{else}}
+    <tr><td colspan="4">No active alerts</td></tr>
+    {{end}}
+</table>
+{{end}}
